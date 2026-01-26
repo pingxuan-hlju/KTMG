@@ -26,3 +26,20 @@ disease classification tasks**.
 
 /KTMG/KTMG_code/mam.py
     Training and testing script for the KTMG model.
+
+## Environment
+Python >= 3.8
+torch
+torchvision
+numpy
+scikit-learn
+pandas
+tensorboardX
+einops
+timm
+networkx
+sympy
+matplotlib
+
+## How to Run the Code
+python KTMG/KTMG_code/mam.py
