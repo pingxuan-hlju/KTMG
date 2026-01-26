@@ -16,19 +16,16 @@ disease classification tasks**.
 
 ## Catalogs
 
-```text
-/KTMG/KTMG_code/models/M3Tf.py
-    Defines the main framework of the KTMG model, including
+
+-**/KTMG/KTMG_code/models/M3Tf.py**:Defines the main framework of the KTMG model, including
     KAN-enhanced Transformer and multimodal graph learning modules.
 
-/KTMG/KTMG_code/models/M3tmb.py
-    Defines the classification head and output prediction module.
+-**/KTMG/KTMG_code/models/M3tmb.py**:Defines the classification head and output prediction module.
 
-/KTMG/KTMG_code/mam.py
-    Training and testing script for the KTMG model.
----
+-**/KTMG/KTMG_code/mam.py**:Training and testing script for the KTMG model.
 
-## Introduction
+
+## Environment
 -Python >= 3.8
 -torch
 -torchvision
@@ -43,4 +40,6 @@ disease classification tasks**.
 -matplotlib
 
 ## How to Run the Code
+```bash
 python KTMG/KTMG_code/mam.py
+```
