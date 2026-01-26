@@ -17,12 +17,12 @@ disease classification tasks**.
 ## Catalogs
 
 
--**/KTMG/KTMG_code/models/M3Tf.py**:Defines the main framework of the KTMG model, including
+- **/KTMG/KTMG_code/models/M3Tf.py**:Defines the main framework of the KTMG model, including
     KAN-enhanced Transformer and multimodal graph learning modules.
 
--**/KTMG/KTMG_code/models/M3tmb.py**:Defines the classification head and output prediction module.
+- **/KTMG/KTMG_code/models/M3tmb.py**:Defines the classification head and output prediction module.
 
--**/KTMG/KTMG_code/mam.py**:Training and testing script for the KTMG model.
+- **/KTMG/KTMG_code/mam.py**:Training and testing script for the KTMG model.
 
 
 ## Environment
