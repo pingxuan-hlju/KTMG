@@ -26,18 +26,19 @@ disease classification tasks**.
 
 
 ## Environment
--Python >= 3.8
--torch
--torchvision
--numpy
--scikit-learn
--pandas
--tensorboardX
--einops
--timm
--networkx
--sympy
--matplotlib
+The KTMG code has been implemented and tested in the following development environment:
+- Python >= 3.8
+- torch
+- torchvision
+- numpy
+- scikit-learn
+- pandas
+- tensorboardX
+- einops
+- timm
+- networkx
+- sympy
+- matplotlib
 
 ## How to Run the Code
 ```bash
